@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 60" fill="none">
+  <!-- Icon Background -->
+  <rect x="0" y="5" width="50" height="50" rx="12" fill="#0F172A"/>
+  
+  <!-- "N" Letter -->
+  <text x="25" y="41" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="white" text-anchor="middle">N</text>
+  
+  <!-- "Notchbook" Text -->
+  <text x="65" y="41" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="white">Notchbook</text>
+</svg>
